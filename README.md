@@ -1,3 +1,4 @@
+> **Note:** This project was generated primarily with AI tools as a learning exercise. I did not independently implement it.
 # 🛡️ MedGuard
 
 ### AI-Assisted Medication Safety & Adverse Drug Reaction Assessment Platform
